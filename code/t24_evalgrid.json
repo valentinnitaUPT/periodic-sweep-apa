@@ -1,0 +1,324 @@
+{
+ "D_dB": {
+  "slow": {
+   "full": -66.91556210616432,
+   "inband": -66.113969455544,
+   "hf": -60.99675486390077,
+   "oct31.5": -111.02749587288146,
+   "oct63": -102.58652046768538,
+   "oct125": -96.7354688313134,
+   "oct250": -92.33174724790038,
+   "oct500": -87.38732103358957,
+   "oct1000": -82.09887280723777,
+   "oct2000": -77.1860941669967,
+   "oct4000": -70.77109690880636,
+   "oct8000": -66.60816326553832,
+   "oct16000": -62.63344523712162
+  },
+  "fast": {
+   "full": -46.915562106164316,
+   "inband": -46.113969455543995,
+   "hf": -40.99675486390077,
+   "oct31.5": -91.02749587288146,
+   "oct63": -82.58652046768538,
+   "oct125": -76.73546883131341,
+   "oct250": -72.33174724790037,
+   "oct500": -67.38732103358957,
+   "oct1000": -62.09887280723776,
+   "oct2000": -57.186094166996696,
+   "oct4000": -50.77109690880636,
+   "oct8000": -46.60816326553832,
+   "oct16000": -42.63344523712162
+  }
+ },
+ "cmp": {
+  "slow|pink_slidex8192|grid": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.0637884319574269,
+    0.11085216439614734
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.3136421394578477,
+    0.08299535829716424
+   ],
+   "inband_shift_dB": 0.011629987373724227
+  },
+  "slow|pink_slidex8192|uniform": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.07541841933115112,
+    0.10863439478090067
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.311104576138069,
+    0.08293552268779147
+   ],
+   "inband_shift_dB": 0.011629987373724227
+  },
+  "slow|pink_slidex2048|grid": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.07928827350747358,
+    0.11276738972504362
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.3060570585935984,
+    0.08200770088802747
+   ],
+   "inband_shift_dB": 0.011588817437352184
+  },
+  "slow|pink_slidex2048|uniform": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.09087709094482577,
+    0.11058228876052145
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.3035237465995424,
+    0.08196938805227154
+   ],
+   "inband_shift_dB": 0.011588817437352184
+  },
+  "slow|pink_slide1r8192|grid": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.647484846817612,
+    0.339741335088451
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    2.2758499688867095,
+    0.14608179879980304
+   ],
+   "inband_shift_dB": 0.009946783904767997
+  },
+  "slow|pink_slide1r8192|uniform": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.65743163072238,
+    0.34116987313135533
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    2.273730141214223,
+    0.14629978980171812
+   ],
+   "inband_shift_dB": 0.009946783904767997
+  },
+  "slow|perfect_slidex8192|grid": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    0.9572665264730915,
+    0.43925829375510606
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.406403201735066,
+    0.05270881413325913
+   ],
+   "inband_shift_dB": 0.02132558464218892
+  },
+  "slow|perfect_slidex8192|uniform": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    0.9359409418309026,
+    0.43921286077991967
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.4018942846428395,
+    0.05247531967618985
+   ],
+   "inband_shift_dB": 0.02132558464218892
+  },
+  "slow|perfect_slidex2048|grid": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    1.0119016987945262,
+    0.5115873486677973
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.3997983835297223,
+    0.05913094902888007
+   ],
+   "inband_shift_dB": 0.02153705182385135
+  },
+  "slow|perfect_slidex2048|uniform": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    0.9903646469706748,
+    0.5116659280079504
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.3953015009937353,
+    0.05904553231306604
+   ],
+   "inband_shift_dB": 0.02153705182385135
+  },
+  "slow|perfect_slide1r8192|grid": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -0.39320035297630795,
+    0.13330086201164448
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    -0.10311084691551642,
+    0.040828378936427684
+   ],
+   "inband_shift_dB": 0.01581704751519286
+  },
+  "slow|perfect_slide1r8192|uniform": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -0.4090174004915008,
+    0.13049113895349865
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    -0.10789819851296478,
+    0.039914618047707094
+   ],
+   "inband_shift_dB": 0.01581704751519286
+  },
+  "fast|pink_slidex8192|grid": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.5885714833749027,
+    0.17475071337363235
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    0.15101729470471614,
+    0.13629660434289304
+   ],
+   "inband_shift_dB": 0.04806080155000947
+  },
+  "fast|pink_slidex8192|uniform": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.6366322849249122,
+    0.1665587391771997
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    0.1368179158564944,
+    0.1371760543941267
+   ],
+   "inband_shift_dB": 0.04806080155000947
+  },
+  "fast|pink_slidex2048|grid": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.1406894927421578,
+    0.07299051252947902
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    0.3758412205029211,
+    0.1472669461852802
+   ],
+   "inband_shift_dB": 0.05297609730081243
+  },
+  "fast|pink_slidex2048|uniform": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.19366559004297024,
+    0.06635255113057587
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    0.3600838224110019,
+    0.14906160631933965
+   ],
+   "inband_shift_dB": 0.05297609730081243
+  },
+  "fast|pink_slide1r8192|grid": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.5966406194330252,
+    0.16719229524961043
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    0.09279376483674717,
+    0.13806534783902383
+   ],
+   "inband_shift_dB": 0.04794785923407163
+  },
+  "fast|pink_slide1r8192|uniform": {
+   "adaptive": "pink_M4",
+   "inband_adaptive_minus_dec": [
+    -0.6445884786670968,
+    0.15923304920442116
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    0.07867863931708463,
+    0.138993474319157
+   ],
+   "inband_shift_dB": 0.04794785923407163
+  },
+  "fast|perfect_slidex8192|grid": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -0.9034071960721484,
+    0.18450313258868722
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    2.8408122003473038,
+    0.17883310189983095
+   ],
+   "inband_shift_dB": 0.04642494351285498
+  },
+  "fast|perfect_slidex8192|uniform": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -0.9498321395850033,
+    0.17133258768088971
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    2.822598884347149,
+    0.17518532354142502
+   ],
+   "inband_shift_dB": 0.04642494351285498
+  },
+  "fast|perfect_slidex2048|grid": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -0.08854660954839133,
+    0.05245065545695921
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.043949488296561,
+    0.10082976584794912
+   ],
+   "inband_shift_dB": 0.055386528893513365
+  },
+  "fast|perfect_slidex2048|uniform": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -0.1439331384419047,
+    0.037847957718619187
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    3.023249833420623,
+    0.09875674160440565
+   ],
+   "inband_shift_dB": 0.055386528893513365
+  },
+  "fast|perfect_slide1r8192|grid": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -0.9889405419145896,
+    0.1299908302344687
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    -0.32049294459094924,
+    0.08147412847995479
+   ],
+   "inband_shift_dB": 0.045313863895811046
+  },
+  "fast|perfect_slide1r8192|uniform": {
+   "adaptive": "perfect_M1",
+   "inband_adaptive_minus_dec": [
+    -1.0342544058104006,
+    0.11821403428111153
+   ],
+   "oct63_8k_adaptive_minus_dec": [
+    -0.3378480721579171,
+    0.07817102835476605
+   ],
+   "inband_shift_dB": 0.045313863895811046
+  }
+ }
+}
